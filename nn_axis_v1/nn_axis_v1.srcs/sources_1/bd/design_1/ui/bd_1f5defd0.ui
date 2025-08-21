@@ -1,0 +1,75 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Addressing View_Layers":"/proc_sys_reset_0_interconnect_aresetn:false|/zynq_ultra_ps_e_0_pl_resetn0:false|/zynq_ultra_ps_e_0_pl_clk0:false|/proc_sys_reset_0_peripheral_aresetn:false|",
+   "Addressing View_ScaleFactor":"0.745087",
+   "Addressing View_TopLeft":"0,-140",
+   "Color Coded_Layers":"/proc_sys_reset_0_interconnect_aresetn:true|/zynq_ultra_ps_e_0_pl_resetn0:true|/zynq_ultra_ps_e_0_pl_clk0:true|/proc_sys_reset_0_peripheral_aresetn:true|",
+   "Color Coded_ScaleFactor":"0.335677",
+   "Color Coded_TopLeft":"0,-349",
+   "Default View_ScaleFactor":"0.426616",
+   "Default View_TopLeft":"0,-66",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Grouping and No Loops_ScaleFactor":"0.344652",
+   "Grouping and No Loops_TopLeft":"0,-299",
+   "Interfaces View_Layers":"/proc_sys_reset_0_interconnect_aresetn:false|/zynq_ultra_ps_e_0_pl_resetn0:false|/zynq_ultra_ps_e_0_pl_clk0:false|/proc_sys_reset_0_peripheral_aresetn:false|",
+   "Interfaces View_ScaleFactor":"0.689305",
+   "Interfaces View_TopLeft":"0,-125",
+   "No Loops_ScaleFactor":"0.454369",
+   "No Loops_TopLeft":"-9,0",
+   "Reduced Jogs_Layers":"/proc_sys_reset_0_interconnect_aresetn:true|/zynq_ultra_ps_e_0_pl_resetn0:true|/zynq_ultra_ps_e_0_pl_clk0:true|/proc_sys_reset_0_peripheral_aresetn:true|",
+   "Reduced Jogs_ScaleFactor":"0.410526",
+   "Reduced Jogs_TopLeft":"-90,0",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 4 -x 1460 -y 900 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 6 -x 2430 -y 920 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 5 -x 2070 -y 940 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 3 -x 920 -y 690 -defaultsOSRD
+preplace inst axis_data_fifo_0 -pg 1 -lvl 3 -x 920 -y 330 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 210 -y 940 -swap {4 3 0 1 2 5 6 7 9 8} -defaultsOSRD
+preplace inst axis_interconnect_0 -pg 1 -lvl 2 -x 560 -y 900 -swap {0 1 2 3 4 5 6 7 8 9 10 11 12 15 14 16 13 17} -defaultsOSRD
+preplace inst axis_data_fifo_1 -pg 1 -lvl 5 -x 2070 -y 480 -swap {0 1 2 3 4 5 6 7 8 9 11 10} -defaultsOSRD
+preplace inst blk_mem_gen_0 -pg 1 -lvl 5 -x 2070 -y 680 -defaultsOSRD
+preplace inst tready_module_0 -pg 1 -lvl 3 -x 920 -y 520 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 5 -x 2070 -y 190 -defaultsOSRD
+preplace inst bram_controller_0 -pg 1 -lvl 4 -x 1460 -y 610 -defaultsOSRD
+preplace inst conv_source_0 -pg 1 -lvl 4 -x 1460 -y 360 -defaultsOSRD
+preplace netloc Net 1 3 2 1150 520 1770
+preplace netloc Net1 1 3 2 1120 80 N
+preplace netloc Net2 1 3 2 1110 100 N
+preplace netloc Net3 1 4 1 1920 240n
+preplace netloc Net4 1 3 2 1120 510 1880
+preplace netloc axis_data_fifo_0_axis_wr_data_count 1 2 3 750 220 1090 220 1810
+preplace netloc blk_mem_gen_0_douta 1 3 2 1150 210 1860
+preplace netloc bram_controller_0_addr 1 4 1 1790 610n
+preplace netloc conv_source_0_datavalid 1 4 1 1830 180n
+preplace netloc conv_source_0_input_data_debug 1 4 1 1820 200n
+preplace netloc conv_source_0_kernel_weights_debug 1 4 1 1840 220n
+preplace netloc conv_source_0_m_axis_tdata 1 4 1 1910 140n
+preplace netloc conv_source_0_m_axis_tlast 1 4 1 1850 330n
+preplace netloc conv_source_0_m_axis_tvalid 1 4 1 1900 160n
+preplace netloc conv_source_0_s_axis_tready 1 3 2 1100 500 1890
+preplace netloc proc_sys_reset_0_interconnect_aresetn 1 1 4 390 1040 NJ 1040 NJ 1040 1890J
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 1 5 400 1030 730 440 1140 530 1780 810 2230J
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 6 20 840 390 700 720 210 1130 200 1800 820 2220
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 5 30 1050 NJ 1050 NJ 1050 NJ 1050 1770
+preplace netloc S00_AXIS_1 1 1 6 410 1020 740J 790 NJ 790 NJ 790 NJ 790 2630
+preplace netloc axi_dma_0_M_AXI_MM2S 1 2 5 740 780 NJ 780 NJ 780 NJ 780 2620
+preplace netloc axi_dma_0_M_AXI_S2MM 1 2 5 750 800 NJ 800 NJ 800 NJ 800 2610
+preplace netloc axi_interconnect_0_M00_AXI 1 5 1 2240 870n
+preplace netloc axis_data_fifo_0_M_AXIS 1 3 1 N 280
+preplace netloc axis_data_fifo_1_M_AXIS 1 5 1 2250 480n
+preplace netloc axis_interconnect_0_M00_AXIS 1 2 1 710 310n
+preplace netloc conv_source_0_m_axis 1 4 1 1870 290n
+preplace netloc smartconnect_0_M00_AXI 1 3 1 1100 690n
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 4 1 N 880
+levelinfo -pg 1 0 210 560 920 1460 2070 2430 2650
+pagesize -pg 1 -db -bbox -sgen 0 0 2650 1060
+"
+}
+{
+   "da_zynq_ultra_ps_e_cnt":"1"
+}

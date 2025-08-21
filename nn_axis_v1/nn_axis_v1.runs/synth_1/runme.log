@@ -1,0 +1,359 @@
+
+*** Running vivado
+    with args -log design_1_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+
+
+****** Vivado v2022.1 (64-bit)
+  **** SW Build 3526262 on Mon Apr 18 15:47:01 MDT 2022
+  **** IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source design_1_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/vivado22/tools/Xilinx/Vivado/2022.1/bin/ip_repo/conv_axis'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/vivado22/tools/Xilinx/Vivado/2022.1/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental /home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top design_1_wrapper -part xczu7ev-ffvc1156-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 668260
+WARNING: [Synth 8-9501] generate block is allowed only inside loop and conditional generate in SystemVerilog mode [/home/vivado22/tools/Xilinx/Vivado/2022.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:4023]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3295.492 ; gain = 193.730 ; free physical = 225350 ; free virtual = 494052
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:12]
+INFO: [Synth 8-6157] synthesizing module 'design_1' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:12]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_dma_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_axi_dma_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_dma_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_axi_dma_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'design_1_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:165]
+WARNING: [Synth 8-7071] port 's2mm_prmry_reset_out_n' of module 'design_1_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:165]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'design_1_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:165]
+WARNING: [Synth 8-7071] port 's2mm_introut' of module 'design_1_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:165]
+WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'design_1_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:165]
+WARNING: [Synth 8-7023] instance 'axi_dma_0' of module 'design_1_axi_dma_0_0' has 64 connections declared, but only 59 given [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:165]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_interconnect_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:530]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_O7FAN0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:975]
+INFO: [Synth 8-6157] synthesizing module 'design_1_auto_pc_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_auto_pc_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_pc_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_auto_pc_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'm_axi_awprot' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:1202]
+WARNING: [Synth 8-7071] port 'm_axi_wstrb' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:1202]
+WARNING: [Synth 8-7071] port 'm_axi_arprot' of module 'design_1_auto_pc_0' is unconnected for instance 'auto_pc' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:1202]
+WARNING: [Synth 8-7023] instance 'auto_pc' of module 'design_1_auto_pc_0' has 60 connections declared, but only 57 given [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:1202]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_O7FAN0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:975]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_interconnect_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:530]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axis_data_fifo_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_axis_data_fifo_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axis_data_fifo_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_axis_data_fifo_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'm_axis_tkeep' of module 'design_1_axis_data_fifo_0_0' is unconnected for instance 'axis_data_fifo_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:285]
+WARNING: [Synth 8-7023] instance 'axis_data_fifo_0' of module 'design_1_axis_data_fifo_0_0' has 13 connections declared, but only 12 given [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:285]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axis_data_fifo_1_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_axis_data_fifo_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axis_data_fifo_1_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_axis_data_fifo_1_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axis_interconnect_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:825]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_1LLE45P' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:905]
+INFO: [Synth 8-6157] synthesizing module 'design_1_auto_us_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_auto_us_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_auto_us_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_auto_us_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_1LLE45P' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:905]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axis_interconnect_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:825]
+INFO: [Synth 8-6157] synthesizing module 'design_1_blk_mem_gen_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_blk_mem_gen_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_blk_mem_gen_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_blk_mem_gen_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'design_1_bram_controller_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_bram_controller_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_bram_controller_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_bram_controller_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'design_1_conv_source_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_conv_source_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_conv_source_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_conv_source_0_0_stub.v:5]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:352]
+INFO: [Synth 8-6157] synthesizing module 'design_1_ila_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_ila_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ila_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_ila_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'design_1_proc_sys_reset_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_proc_sys_reset_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_proc_sys_reset_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_proc_sys_reset_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:367]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:367]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_proc_sys_reset_0_0' is unconnected for instance 'proc_sys_reset_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:367]
+WARNING: [Synth 8-7023] instance 'proc_sys_reset_0' of module 'design_1_proc_sys_reset_0_0' has 10 connections declared, but only 7 given [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:367]
+INFO: [Synth 8-6157] synthesizing module 'design_1_smartconnect_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_smartconnect_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_smartconnect_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_smartconnect_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'design_1_tready_module_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_tready_module_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_tready_module_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_tready_module_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'design_1_zynq_ultra_ps_e_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_zynq_ultra_ps_e_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_zynq_ultra_ps_e_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/.Xil/Vivado-668177-iiitbsarl/realtime/design_1_zynq_ultra_ps_e_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'maxigp0_awuser' of module 'design_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:449]
+WARNING: [Synth 8-7071] port 'maxigp0_aruser' of module 'design_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:449]
+WARNING: [Synth 8-7071] port 'saxigp0_bid' of module 'design_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:449]
+WARNING: [Synth 8-7071] port 'saxigp0_rid' of module 'design_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:449]
+WARNING: [Synth 8-7023] instance 'zynq_ultra_ps_e_0' of module 'design_1_zynq_ultra_ps_e_0_0' has 82 connections declared, but only 78 given [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:449]
+INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:12]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'axis_data_fifo_0'. This will prevent further optimization [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:285]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'ila_0'. This will prevent further optimization [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:352]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'conv_source_0'. This will prevent further optimization [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:336]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'blk_mem_gen_0'. This will prevent further optimization [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:326]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'axis_data_fifo_1'. This will prevent further optimization [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:298]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'tready_module_0'. This will prevent further optimization [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:444]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'bram_controller_0'. This will prevent further optimization [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/synth/design_1.v:331]
+WARNING: [Synth 8-7129] Port M_AXIS_ACLK in module s00_couplers_imp_1LLE45P is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_AXIS_ARESETN in module s00_couplers_imp_1LLE45P is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLK in module design_1_axis_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESETN in module design_1_axis_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_O7FAN0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_O7FAN0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLK in module design_1_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESETN in module design_1_axi_interconnect_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3362.398 ; gain = 260.637 ; free physical = 226111 ; free virtual = 494813
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3380.211 ; gain = 278.449 ; free physical = 226111 ; free virtual = 494813
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3380.211 ; gain = 278.449 ; free physical = 226111 ; free virtual = 494813
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3380.211 ; gain = 0.000 ; free physical = 226088 ; free virtual = 494791
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_zynq_ultra_ps_e_0_0/design_1_zynq_ultra_ps_e_0_0/design_1_zynq_ultra_ps_e_0_0_in_context.xdc] for cell 'design_1_i/zynq_ultra_ps_e_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_zynq_ultra_ps_e_0_0/design_1_zynq_ultra_ps_e_0_0/design_1_zynq_ultra_ps_e_0_0_in_context.xdc] for cell 'design_1_i/zynq_ultra_ps_e_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0/design_1_axi_dma_0_0_in_context.xdc] for cell 'design_1_i/axi_dma_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0/design_1_axi_dma_0_0_in_context.xdc] for cell 'design_1_i/axi_dma_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0/design_1_auto_pc_0_in_context.xdc] for cell 'design_1_i/axi_interconnect_0/s00_couplers/auto_pc'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0/design_1_auto_pc_0_in_context.xdc] for cell 'design_1_i/axi_interconnect_0/s00_couplers/auto_pc'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/design_1_smartconnect_0_0/design_1_smartconnect_0_0_in_context.xdc] for cell 'design_1_i/smartconnect_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/design_1_smartconnect_0_0/design_1_smartconnect_0_0_in_context.xdc] for cell 'design_1_i/smartconnect_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_0_0/design_1_axis_data_fifo_0_0/design_1_axis_data_fifo_0_0_in_context.xdc] for cell 'design_1_i/axis_data_fifo_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_0_0/design_1_axis_data_fifo_0_0/design_1_axis_data_fifo_0_0_in_context.xdc] for cell 'design_1_i/axis_data_fifo_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_proc_sys_reset_0_0/design_1_proc_sys_reset_0_0/design_1_proc_sys_reset_0_0_in_context.xdc] for cell 'design_1_i/proc_sys_reset_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_proc_sys_reset_0_0/design_1_proc_sys_reset_0_0/design_1_proc_sys_reset_0_0_in_context.xdc] for cell 'design_1_i/proc_sys_reset_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_auto_us_0/design_1_auto_us_0/design_1_auto_us_0_in_context.xdc] for cell 'design_1_i/axis_interconnect_0/s00_couplers/auto_us'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_auto_us_0/design_1_auto_us_0/design_1_auto_us_0_in_context.xdc] for cell 'design_1_i/axis_interconnect_0/s00_couplers/auto_us'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_1_0/design_1_axis_data_fifo_1_0/design_1_axis_data_fifo_1_0_in_context.xdc] for cell 'design_1_i/axis_data_fifo_1'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_1_0/design_1_axis_data_fifo_1_0/design_1_axis_data_fifo_1_0_in_context.xdc] for cell 'design_1_i/axis_data_fifo_1'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_blk_mem_gen_0_0/design_1_blk_mem_gen_0_0/design_1_blk_mem_gen_0_0_in_context.xdc] for cell 'design_1_i/blk_mem_gen_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_blk_mem_gen_0_0/design_1_blk_mem_gen_0_0/design_1_blk_mem_gen_0_0_in_context.xdc] for cell 'design_1_i/blk_mem_gen_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_tready_module_0_0/design_1_tready_module_0_0/design_1_tready_module_0_0_in_context.xdc] for cell 'design_1_i/tready_module_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_tready_module_0_0/design_1_tready_module_0_0/design_1_tready_module_0_0_in_context.xdc] for cell 'design_1_i/tready_module_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_ila_0_0/design_1_ila_0_0/design_1_ila_0_0_in_context.xdc] for cell 'design_1_i/ila_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_ila_0_0/design_1_ila_0_0/design_1_ila_0_0_in_context.xdc] for cell 'design_1_i/ila_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_bram_controller_0_0/design_1_bram_controller_0_0/design_1_bram_controller_0_0_in_context.xdc] for cell 'design_1_i/bram_controller_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_bram_controller_0_0/design_1_bram_controller_0_0/design_1_bram_controller_0_0_in_context.xdc] for cell 'design_1_i/bram_controller_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_conv_source_0_0/design_1_conv_source_0_0/design_1_conv_source_0_0_in_context.xdc] for cell 'design_1_i/conv_source_0'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_conv_source_0_0/design_1_conv_source_0_0/design_1_conv_source_0_0_in_context.xdc] for cell 'design_1_i/conv_source_0'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3430.039 ; gain = 0.000 ; free physical = 226076 ; free virtual = 494778
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3430.039 ; gain = 0.000 ; free physical = 226076 ; free virtual = 494778
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'design_1_i/blk_mem_gen_0' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3430.039 ; gain = 328.277 ; free physical = 226184 ; free virtual = 494886
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3430.039 ; gain = 328.277 ; free physical = 226184 ; free virtual = 494886
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/zynq_ultra_ps_e_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_dma_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_interconnect_0/s00_couplers/auto_pc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axi_interconnect_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/smartconnect_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axis_data_fifo_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/proc_sys_reset_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axis_interconnect_0/s00_couplers/auto_us. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axis_interconnect_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/axis_data_fifo_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/blk_mem_gen_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/tready_module_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/ila_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/bram_controller_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_1_i/conv_source_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3430.039 ; gain = 328.277 ; free physical = 226184 ; free virtual = 494886
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3430.039 ; gain = 328.277 ; free physical = 226184 ; free virtual = 494888
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port ACLK in module design_1_axis_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESETN in module design_1_axis_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_AXIS_ACLK in module design_1_axis_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_AXIS_ARESETN in module design_1_axis_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLK in module design_1_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESETN in module design_1_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module design_1_axi_interconnect_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design_1_axi_interconnect_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 3430.039 ; gain = 328.277 ; free physical = 226209 ; free virtual = 494917
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 3836.031 ; gain = 734.270 ; free physical = 225852 ; free virtual = 494559
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 3836.031 ; gain = 734.270 ; free physical = 225852 ; free virtual = 494559
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 3856.070 ; gain = 754.309 ; free physical = 225828 ; free virtual = 494535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3862.008 ; gain = 760.246 ; free physical = 225842 ; free virtual = 494550
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3862.008 ; gain = 760.246 ; free physical = 225842 ; free virtual = 494550
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3862.008 ; gain = 760.246 ; free physical = 225842 ; free virtual = 494550
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3862.008 ; gain = 760.246 ; free physical = 225842 ; free virtual = 494550
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3862.008 ; gain = 760.246 ; free physical = 225842 ; free virtual = 494550
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3862.008 ; gain = 760.246 ; free physical = 225842 ; free virtual = 494550
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-----------------------------+----------+
+|      |BlackBox name                |Instances |
++------+-----------------------------+----------+
+|1     |design_1_auto_pc_0           |         1|
+|2     |design_1_auto_us_0           |         1|
+|3     |design_1_axi_dma_0_0         |         1|
+|4     |design_1_axis_data_fifo_0_0  |         1|
+|5     |design_1_axis_data_fifo_1_0  |         1|
+|6     |design_1_blk_mem_gen_0_0     |         1|
+|7     |design_1_bram_controller_0_0 |         1|
+|8     |design_1_conv_source_0_0     |         1|
+|9     |design_1_ila_0_0             |         1|
+|10    |design_1_proc_sys_reset_0_0  |         1|
+|11    |design_1_smartconnect_0_0    |         1|
+|12    |design_1_tready_module_0_0   |         1|
+|13    |design_1_zynq_ultra_ps_e_0_0 |         1|
++------+-----------------------------+----------+
+
+Report Cell Usage: 
++------+---------------------------+------+
+|      |Cell                       |Count |
++------+---------------------------+------+
+|1     |design_1_auto_pc           |     1|
+|2     |design_1_auto_us           |     1|
+|3     |design_1_axi_dma_0         |     1|
+|4     |design_1_axis_data_fifo_0  |     1|
+|5     |design_1_axis_data_fifo_1  |     1|
+|6     |design_1_blk_mem_gen_0     |     1|
+|7     |design_1_bram_controller_0 |     1|
+|8     |design_1_conv_source_0     |     1|
+|9     |design_1_ila_0             |     1|
+|10    |design_1_proc_sys_reset_0  |     1|
+|11    |design_1_smartconnect_0    |     1|
+|12    |design_1_tready_module_0   |     1|
+|13    |design_1_zynq_ultra_ps_e_0 |     1|
++------+---------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3862.008 ; gain = 760.246 ; free physical = 225842 ; free virtual = 494550
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 9 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 3862.008 ; gain = 710.418 ; free physical = 225842 ; free virtual = 494550
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 3862.016 ; gain = 760.246 ; free physical = 225842 ; free virtual = 494550
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:00 . Memory (MB): peak = 3862.016 ; gain = 0.000 ; free physical = 225910 ; free virtual = 494618
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3900.633 ; gain = 0.000 ; free physical = 225861 ; free virtual = 494568
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: b631ba30
+INFO: [Common 17-83] Releasing license: Synthesis
+67 Infos, 41 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 3914.570 ; gain = 812.809 ; free physical = 225837 ; free virtual = 494545
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.collectionResultDisplayLimit
+INFO: [Common 17-1381] The checkpoint '/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Aug 17 11:54:55 2025...

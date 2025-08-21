@@ -1,0 +1,33 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../project_1.gen/sources_1/ip/WEIGHT_3/sim/WEIGHT_3.v" \
+"../../../../project_1.gen/sources_1/ip/WEIGHT_2/sim/WEIGHT_2.v" \
+"../../../../project_1.gen/sources_1/ip/WEIGHT_1/sim/WEIGHT_1.v" \
+"../../../../project_1.gen/sources_1/ip/IMAGE_3/sim/IMAGE_3.v" \
+"../../../../project_1.gen/sources_1/ip/IMAGE_2/sim/IMAGE_2.v" \
+"../../../../project_1.gen/sources_1/ip/IMAGE_1/sim/IMAGE_1.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/CCU.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/Convolution.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/DE.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/PE.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/Systolic.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/ZPU.v" \
+"../../../../project_1.srcs/sources_1/new/conv_source.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul1.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul10.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul11.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul2.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul3.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul4.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul5.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul6.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul7.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul8.v" \
+"../../../../project_1.srcs/sources_1/imports/sources/multipliers/mul9.v" \
+"../../../../project_1.srcs/sim_1/imports/Conv_files/Convolution_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

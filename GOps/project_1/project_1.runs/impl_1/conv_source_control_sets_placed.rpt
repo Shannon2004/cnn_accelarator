@@ -1,0 +1,99 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (lin64) Build 3526262 Mon Apr 18 15:47:01 MDT 2022
+| Date         : Sat Aug  9 00:03:05 2025
+| Host         : iiitbsarl running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_control_sets -verbose -file conv_source_control_sets_placed.rpt
+| Design       : conv_source
+| Device       : xczu7ev
+----------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    21 |
+|    Minimum number of control sets                        |    21 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |     9 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    21 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     1 |
+| >= 16              |    18 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              14 |            7 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |            1152 |          215 |
+| Yes          | No                    | No                     |             210 |           39 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             199 |           41 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+--------------------------------------------------------+------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |                      Enable Signal                     |             Set/Reset Signal             | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+--------------------------------------------------------+------------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | genblk1[0].u1/control_unit/FSM_onehot_state[2]_i_1_n_0 |                                          |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG | reset_IBUF_inst/O                                      |                                          |                4 |             12 |         3.00 |
+|  clk_IBUF_BUFG |                                                        |                                          |                7 |             14 |         2.00 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p44/buffbval_44          |                4 |             32 |         8.00 |
+|  clk_IBUF_BUFG | genblk1[0].u1/control_unit/conv_valid_i_2_n_0          | genblk1[0].u1/s/p55/pe_valid_reg_0       |                6 |             33 |         5.50 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p23/SR[0]                |                8 |             64 |         8.00 |
+|  clk_IBUF_BUFG | genblk1[0].u1/control_unit/r4[31]_i_1_n_0              |                                          |               14 |             64 |         4.57 |
+|  clk_IBUF_BUFG | genblk1[0].u1/s/p55/pe_valid_reg_1[0]                  |                                          |               24 |             64 |         2.67 |
+|  clk_IBUF_BUFG | genblk1[0].u1/s/p55/E[0]                               |                                          |               20 |             64 |         3.20 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/d15/SR[0]                |               13 |             64 |         4.92 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p33/SR[0]                |                8 |             64 |         8.00 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p13/SR[0]                |                8 |             64 |         8.00 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p12/SR[0]                |                8 |             64 |         8.00 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p22/buffb_valid_reg_2[0] |                8 |             64 |         8.00 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p22/SR[0]                |               12 |             64 |         5.33 |
+|  clk_IBUF_BUFG | zpu_inp/FSM_onehot_state[2]_i_2_n_0                    | data_valid                               |               19 |             83 |         4.37 |
+|  clk_IBUF_BUFG | zpu_weight/FSM_onehot_state[2]_i_1__0_n_0              | data_valid                               |               16 |             83 |         5.19 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p33/buffbval_33          |               33 |            128 |         3.88 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/p22/buffb_valid_reg_0    |               42 |            160 |         3.81 |
+|  clk_IBUF_BUFG |                                                        | zpu_inp/valid2                           |               61 |            192 |         3.15 |
+|  clk_IBUF_BUFG |                                                        | genblk1[0].u1/s/d15/buffb_valid_reg_0    |               52 |            192 |         3.69 |
++----------------+--------------------------------------------------------+------------------------------------------+------------------+----------------+--------------+
+
+

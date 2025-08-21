@@ -1,0 +1,392 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:47:01 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Sun Aug 17 11:53:15 2025
+# Process ID: 666575
+# Current directory: /home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/design_1_conv_source_0_0_synth_1
+# Command line: vivado -log design_1_conv_source_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_conv_source_0_0.tcl
+# Log file: /home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/design_1_conv_source_0_0_synth_1/design_1_conv_source_0_0.vds
+# Journal file: /home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/design_1_conv_source_0_0_synth_1/vivado.jou
+# Running On: iiitbsarl, OS: Linux, CPU Frequency: 3163.258 MHz, CPU Physical cores: 32, Host memory: 269698 MB
+#-----------------------------------------------------------
+source design_1_conv_source_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/vivado22/tools/Xilinx/Vivado/2022.1/bin/ip_repo/conv_axis'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/vivado22/tools/Xilinx/Vivado/2022.1/data/ip'.
+Command: synth_design -top design_1_conv_source_0_0 -part xczu7ev-ffvc1156-2-e -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 666711
+WARNING: [Synth 8-9501] generate block is allowed only inside loop and conditional generate in SystemVerilog mode [/home/vivado22/tools/Xilinx/Vivado/2022.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:4023]
+WARNING: [Synth 8-9971] redeclaration of ansi port 'conv_valid' is not allowed [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Convolution.v:14]
+WARNING: [Synth 8-9187] begin/end is required for generate-for in this mode of verilog [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/conv_source.v:125]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3211.465 ; gain = 223.797 ; free physical = 189629 ; free virtual = 458249
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_conv_source_0_0' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_conv_source_0_0/synth/design_1_conv_source_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'conv_source' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/conv_source.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Convolution' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Convolution.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Systolic' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Systolic.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PE' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/PE.v:1]
+INFO: [Synth 8-6157] synthesizing module 'signed_mul11' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/mul11.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mul16u_HFD' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/mul11.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'mul16u_HFD' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/mul11.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'signed_mul11' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/mul11.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'PE' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/PE.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DE' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/DE.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'DE' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/DE.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Systolic' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Systolic.v:1]
+INFO: [Synth 8-6157] synthesizing module 'CCU' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/CCU.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/CCU.v:65]
+INFO: [Synth 8-6155] done synthesizing module 'CCU' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/CCU.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Convolution' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Convolution.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ZPU' [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/ZPU.v:3]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/ZPU.v:39]
+INFO: [Synth 8-6155] done synthesizing module 'ZPU' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/ZPU.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'conv_source' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/conv_source.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_conv_source_0_0' (0#1) [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ip/design_1_conv_source_0_0/synth/design_1_conv_source_0_0.v:53]
+WARNING: [Synth 8-6014] Unused sequential element prod_reg was removed.  [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/PE.v:108]
+WARNING: [Synth 8-3848] Net diagval_14 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Systolic.v:63]
+WARNING: [Synth 8-3848] Net diagval_15 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Systolic.v:63]
+WARNING: [Synth 8-3848] Net diagval_25 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Systolic.v:64]
+WARNING: [Synth 8-3848] Net diagval_41 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Systolic.v:66]
+WARNING: [Synth 8-3848] Net diagval_51 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Systolic.v:67]
+WARNING: [Synth 8-3848] Net diagval_52 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/Systolic.v:67]
+WARNING: [Synth 8-6014] Unused sequential element b3_reg was removed.  [/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.gen/sources_1/bd/design_1/ipshared/7ac8/src/CCU.v:74]
+WARNING: [Synth 8-7129] Port reset in module Convolution is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_valid in module Convolution is either unconnected or has no load
+WARNING: [Synth 8-7129] Port m_axis_tready in module conv_source is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3280.371 ; gain = 292.703 ; free physical = 198571 ; free virtual = 467197
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3298.184 ; gain = 310.516 ; free physical = 199095 ; free virtual = 467722
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3298.184 ; gain = 310.516 ; free physical = 199097 ; free virtual = 467724
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3298.184 ; gain = 0.000 ; free physical = 199198 ; free virtual = 467825
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3446.090 ; gain = 0.000 ; free physical = 199886 ; free virtual = 468512
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3469.902 ; gain = 23.812 ; free physical = 199886 ; free virtual = 468511
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3469.902 ; gain = 482.234 ; free physical = 199886 ; free virtual = 468521
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3469.902 ; gain = 482.234 ; free physical = 199886 ; free virtual = 468521
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3469.902 ; gain = 482.234 ; free physical = 199886 ; free virtual = 468521
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'CCU'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ZPU'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               00
+                 iSTATE0 |                              010 |                               01
+                 iSTATE1 |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'CCU'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               00
+                 iSTATE0 |                              010 |                               01
+                 iSTATE1 |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'ZPU'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 3469.902 ; gain = 482.234 ; free physical = 199868 ; free virtual = 468508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 40    
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 38    
+	   2 Input    3 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 19    
++---Registers : 
+	               32 Bit    Registers := 95    
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 78    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 69    
+	   3 Input   32 Bit        Muxes := 16    
+	   2 Input   16 Bit        Muxes := 38    
+	   2 Input    3 Bit        Muxes := 1     
+	   3 Input    1 Bit        Muxes := 11    
+	   2 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+WARNING: [Synth 8-7129] Port m_axis_tready in module design_1_conv_source_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 3469.902 ; gain = 482.234 ; free physical = 199771 ; free virtual = 468444
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 3823.277 ; gain = 835.609 ; free physical = 195707 ; free virtual = 464398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 3823.277 ; gain = 835.609 ; free physical = 195780 ; free virtual = 464471
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 3839.293 ; gain = 851.625 ; free physical = 196133 ; free virtual = 464824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 3848.199 ; gain = 860.531 ; free physical = 200176 ; free virtual = 468853
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 3848.199 ; gain = 860.531 ; free physical = 200238 ; free virtual = 468914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3848.199 ; gain = 860.531 ; free physical = 206461 ; free virtual = 475137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3848.199 ; gain = 860.531 ; free physical = 207321 ; free virtual = 475998
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3848.199 ; gain = 860.531 ; free physical = 207602 ; free virtual = 476280
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3848.199 ; gain = 860.531 ; free physical = 207593 ; free virtual = 476270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |CARRY8          |   144|
+|2     |DSP_ALU         |    19|
+|3     |DSP_A_B_DATA    |    19|
+|4     |DSP_C_DATA      |    19|
+|5     |DSP_MULTIPLIER  |    19|
+|6     |DSP_M_DATA      |    19|
+|7     |DSP_OUTPUT      |    19|
+|8     |DSP_PREADD      |    19|
+|9     |DSP_PREADD_DATA |    19|
+|10    |LUT1            |   617|
+|11    |LUT2            |   151|
+|12    |LUT3            |   205|
+|13    |LUT4            |   462|
+|14    |LUT5            |   687|
+|15    |LUT6            |   293|
+|16    |FDCE            |   295|
+|17    |FDRE            |  1560|
+|18    |FDSE            |     2|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3848.199 ; gain = 860.531 ; free physical = 207601 ; free virtual = 476278
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 3848.199 ; gain = 688.812 ; free physical = 207624 ; free virtual = 476302
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3848.207 ; gain = 860.531 ; free physical = 207624 ; free virtual = 476302
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3859.168 ; gain = 0.000 ; free physical = 207788 ; free virtual = 476466
+INFO: [Netlist 29-17] Analyzing 163 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3921.934 ; gain = 0.000 ; free physical = 207838 ; free virtual = 476512
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 19 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 19 instances
+
+Synth Design complete, checksum: 8185fdab
+INFO: [Common 17-83] Releasing license: Synthesis
+45 Infos, 16 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 3921.934 ; gain = 1051.266 ; free physical = 207814 ; free virtual = 476488
+INFO: [Common 17-1381] The checkpoint '/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/design_1_conv_source_0_0_synth_1/design_1_conv_source_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_conv_source_0_0, cache-ID = a53ed499f5568bfa
+INFO: [Coretcl 2-1174] Renamed 69 cell refs.
+INFO: [Common 17-1381] The checkpoint '/home/vivado22/Thread_Exec_v1/nn_axis_v1/nn_axis_v1.runs/design_1_conv_source_0_0_synth_1/design_1_conv_source_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_conv_source_0_0_utilization_synth.rpt -pb design_1_conv_source_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Aug 17 11:53:48 2025...

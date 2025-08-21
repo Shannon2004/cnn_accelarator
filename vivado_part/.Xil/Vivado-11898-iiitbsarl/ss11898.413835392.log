@@ -1,0 +1,8 @@
+srcscan starts
+INFO: analyzing module vio_0 (VERI-9002)
+Listing tops:
+VeriPriorityTop library:xil_defaultlib mod:vio_0
+VeriTop library:xil_defaultlib mod:vio_0
+END of tops
+/home/vivado22/Thread_Exec_v1/vivado_part/vivado_projects/conv_vivado_ip_5/conv_vivado_ip_5.gen/sources_1/ip/vio_0/sim/vio_0.v(49): INFO: compiling module 'vio_0_default' (VERI-1018)
+srcscan exits with return value 0

@@ -1,0 +1,444 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:47:01 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Sat Aug  9 00:01:45 2025
+# Process ID: 2239743
+# Current directory: /home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1
+# Command line: vivado -log conv_source.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source conv_source.tcl
+# Log file: /home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/conv_source.vds
+# Journal file: /home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/vivado.jou
+# Running On: iiitbsarl, OS: Linux, CPU Frequency: 5032.380 MHz, CPU Physical cores: 32, Host memory: 269698 MB
+#-----------------------------------------------------------
+source conv_source.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/utils_1/imports/synth_1/conv_source.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/utils_1/imports/synth_1/conv_source.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top conv_source -part xczu7ev-ffvc1156-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2239769
+WARNING: [Synth 8-9971] redeclaration of ansi port 'conv_valid' is not allowed [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Convolution.v:14]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3212.496 ; gain = 222.828 ; free physical = 226345 ; free virtual = 499327
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'conv_source' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/new/conv_source.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Convolution' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Convolution.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Systolic' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Systolic.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PE' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/PE.v:1]
+	Parameter APPROX_MODULE bound to: 4'b1010 
+INFO: [Synth 8-6157] synthesizing module 'signed_mul11' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/multipliers/mul11.v:1]
+INFO: [Synth 8-6157] synthesizing module 'mul16u_HFD' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/multipliers/mul11.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'mul16u_HFD' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/multipliers/mul11.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'signed_mul11' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/multipliers/mul11.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'PE' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/PE.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DE' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/DE.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'DE' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/DE.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Systolic' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Systolic.v:1]
+INFO: [Synth 8-6157] synthesizing module 'CCU' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/CCU.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/CCU.v:65]
+INFO: [Synth 8-6155] done synthesizing module 'CCU' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/CCU.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Convolution' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Convolution.v:1]
+INFO: [Synth 8-6157] synthesizing module 'IMAGE_1' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/IMAGE_1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'IMAGE_1' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/IMAGE_1_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'IMAGE_2' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/IMAGE_2_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'IMAGE_2' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/IMAGE_2_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'IMAGE_3' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/IMAGE_3_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'IMAGE_3' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/IMAGE_3_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'WEIGHT_1' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/WEIGHT_1_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'WEIGHT_1' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/WEIGHT_1_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'WEIGHT_2' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/WEIGHT_2_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'WEIGHT_2' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/WEIGHT_2_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'WEIGHT_3' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/WEIGHT_3_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'WEIGHT_3' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/.Xil/Vivado-2239743-iiitbsarl/realtime/WEIGHT_3_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'ZPU' [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/ZPU.v:3]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/ZPU.v:39]
+INFO: [Synth 8-6155] done synthesizing module 'ZPU' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/ZPU.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'conv_source' (0#1) [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/new/conv_source.v:1]
+WARNING: [Synth 8-6014] Unused sequential element prod_reg was removed.  [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/PE.v:108]
+WARNING: [Synth 8-3848] Net diagval_14 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Systolic.v:63]
+WARNING: [Synth 8-3848] Net diagval_15 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Systolic.v:63]
+WARNING: [Synth 8-3848] Net diagval_25 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Systolic.v:64]
+WARNING: [Synth 8-3848] Net diagval_41 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Systolic.v:66]
+WARNING: [Synth 8-3848] Net diagval_51 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Systolic.v:67]
+WARNING: [Synth 8-3848] Net diagval_52 in module/entity Systolic does not have driver. [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/Systolic.v:67]
+WARNING: [Synth 8-6014] Unused sequential element b3_reg was removed.  [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/sources_1/imports/sources/CCU.v:74]
+WARNING: [Synth 8-7129] Port reset in module Convolution is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_valid in module Convolution is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 3281.402 ; gain = 291.734 ; free physical = 227099 ; free virtual = 500081
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3299.215 ; gain = 309.547 ; free physical = 227102 ; free virtual = 500084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3299.215 ; gain = 309.547 ; free physical = 227102 ; free virtual = 500084
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3299.215 ; gain = 0.000 ; free physical = 227103 ; free virtual = 500085
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/IMAGE_1/IMAGE_1/IMAGE_1_in_context.xdc] for cell 'I1'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/IMAGE_1/IMAGE_1/IMAGE_1_in_context.xdc] for cell 'I1'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/IMAGE_2/IMAGE_2/IMAGE_2_in_context.xdc] for cell 'I2'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/IMAGE_2/IMAGE_2/IMAGE_2_in_context.xdc] for cell 'I2'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/IMAGE_3/IMAGE_3/IMAGE_3_in_context.xdc] for cell 'I3'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/IMAGE_3/IMAGE_3/IMAGE_3_in_context.xdc] for cell 'I3'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/WEIGHT_1/WEIGHT_1/WEIGHT_1_in_context.xdc] for cell 'W1'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/WEIGHT_1/WEIGHT_1/WEIGHT_1_in_context.xdc] for cell 'W1'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/WEIGHT_2/WEIGHT_2/WEIGHT_2_in_context.xdc] for cell 'W2'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/WEIGHT_2/WEIGHT_2/WEIGHT_2_in_context.xdc] for cell 'W2'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/WEIGHT_3/WEIGHT_3/WEIGHT_3_in_context.xdc] for cell 'W3'
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.gen/sources_1/ip/WEIGHT_3/WEIGHT_3/WEIGHT_3_in_context.xdc] for cell 'W3'
+Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/constrs_1/new/constraints.xdc]
+Finished Parsing XDC File [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/constrs_1/new/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.srcs/constrs_1/new/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/conv_source_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/conv_source_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3471.902 ; gain = 0.000 ; free physical = 227229 ; free virtual = 500211
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3471.902 ; gain = 0.000 ; free physical = 227229 ; free virtual = 500211
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'I1' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'I2' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'I3' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'W1' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'W2' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'W3' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3471.902 ; gain = 482.234 ; free physical = 227279 ; free virtual = 500261
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3471.902 ; gain = 482.234 ; free physical = 227279 ; free virtual = 500261
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for I1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for I2. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for I3. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for W1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for W2. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for W3. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 3471.902 ; gain = 482.234 ; free physical = 227279 ; free virtual = 500261
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'CCU'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ZPU'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               00
+                 iSTATE0 |                              010 |                               01
+                 iSTATE1 |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'CCU'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               00
+                 iSTATE0 |                              010 |                               01
+                 iSTATE1 |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'ZPU'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 3471.902 ; gain = 482.234 ; free physical = 227295 ; free virtual = 500277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 40    
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 38    
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 19    
++---XORs : 
+	               32 Bit    Wide XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 86    
+	               10 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 75    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 69    
+	   3 Input   32 Bit        Muxes := 16    
+	   2 Input   16 Bit        Muxes := 38    
+	   2 Input    2 Bit        Muxes := 1     
+	   3 Input    1 Bit        Muxes := 11    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+DSP Report: Generating DSP Z, operation Mode is: A*B.
+DSP Report: operator Z is absorbed into DSP Z.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3471.902 ; gain = 482.234 ; free physical = 227404 ; free virtual = 500391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 3825.309 ; gain = 835.641 ; free physical = 227043 ; free virtual = 500030
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 3849.332 ; gain = 859.664 ; free physical = 227005 ; free virtual = 499993
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 3857.340 ; gain = 867.672 ; free physical = 226993 ; free virtual = 499980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3857.340 ; gain = 867.672 ; free physical = 226995 ; free virtual = 499982
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3857.340 ; gain = 867.672 ; free physical = 226995 ; free virtual = 499982
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3857.340 ; gain = 867.672 ; free physical = 226995 ; free virtual = 499982
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3857.340 ; gain = 867.672 ; free physical = 226995 ; free virtual = 499982
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3857.340 ; gain = 867.672 ; free physical = 226995 ; free virtual = 499982
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3857.340 ; gain = 867.672 ; free physical = 226995 ; free virtual = 499982
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mul16u_HFD  | A*B         | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |IMAGE_1       |         1|
+|2     |IMAGE_2       |         1|
+|3     |IMAGE_3       |         1|
+|4     |WEIGHT_1      |         1|
+|5     |WEIGHT_2      |         1|
+|6     |WEIGHT_3      |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |IMAGE           |     3|
+|4     |WEIGHT          |     3|
+|7     |BUFG            |     1|
+|8     |CARRY8          |   144|
+|9     |DSP_ALU         |    19|
+|10    |DSP_A_B_DATA    |    19|
+|11    |DSP_C_DATA      |    19|
+|12    |DSP_MULTIPLIER  |    19|
+|13    |DSP_M_DATA      |    19|
+|14    |DSP_OUTPUT      |    19|
+|15    |DSP_PREADD      |    19|
+|16    |DSP_PREADD_DATA |    19|
+|17    |LUT1            |   617|
+|18    |LUT2            |   154|
+|19    |LUT3            |   202|
+|20    |LUT4            |   465|
+|21    |LUT5            |   692|
+|22    |LUT6            |   303|
+|23    |FDRE            |  1573|
+|24    |FDSE            |     2|
+|25    |IBUF            |     2|
+|26    |OBUF            |     2|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3857.340 ; gain = 867.672 ; free physical = 226995 ; free virtual = 499982
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 3857.340 ; gain = 694.984 ; free physical = 226995 ; free virtual = 499982
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 3857.348 ; gain = 867.672 ; free physical = 226995 ; free virtual = 499982
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3868.309 ; gain = 0.000 ; free physical = 227040 ; free virtual = 500028
+INFO: [Netlist 29-17] Analyzing 166 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3926.105 ; gain = 0.000 ; free physical = 226973 ; free virtual = 499961
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 22 instances were transformed.
+  BUFG => BUFGCE: 1 instance 
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 19 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 2 instances
+
+Synth Design complete, checksum: 3a8fd5bc
+INFO: [Common 17-83] Releasing license: Synthesis
+58 Infos, 18 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 3926.105 ; gain = 1056.438 ; free physical = 227108 ; free virtual = 500095
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.collectionResultDisplayLimit
+INFO: [Common 17-1381] The checkpoint '/home/vivado22/Thread_Exec_v1/GOps/project_1/project_1.runs/synth_1/conv_source.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file conv_source_utilization_synth.rpt -pb conv_source_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Aug  9 00:02:16 2025...

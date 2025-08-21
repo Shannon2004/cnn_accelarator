@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xczu7ev-ffvc1156-2-e" LaunchTime="1754677904" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/conv_source.dcp">
+  <File Type="VDS-TIMINGSUMMARY" Name="conv_source_timing_summary_synth.rpt"/>
+  <File Type="RDS-DCP" Name="conv_source.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="conv_source_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="conv_source_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="conv_source_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="conv_source.vds"/>
+  <File Type="REPORTS-TCL" Name="conv_source_reports.tcl"/>
+  <File Type="VDS-TIMING-PB" Name="conv_source_timing_summary_synth.pb"/>
+  <File Type="PA-TCL" Name="conv_source.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/sources/CCU.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/CCU.v"/>
+        <Attr Name="ImportTime" Val="1750756804"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/Convolution.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/Convolution.v"/>
+        <Attr Name="ImportTime" Val="1750758864"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/DE.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/DE.v"/>
+        <Attr Name="ImportTime" Val="1750757333"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/PE.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/PE.v"/>
+        <Attr Name="ImportTime" Val="1751905701"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/Systolic.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/Systolic.v"/>
+        <Attr Name="ImportTime" Val="1751907554"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/ZPU.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/ZPU.v"/>
+        <Attr Name="ImportTime" Val="1750757427"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul1.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul1.v"/>
+        <Attr Name="ImportTime" Val="1751825901"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul10.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul10.v"/>
+        <Attr Name="ImportTime" Val="1751826000"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul11.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul11.v"/>
+        <Attr Name="ImportTime" Val="1751895955"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul2.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul2.v"/>
+        <Attr Name="ImportTime" Val="1751825917"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul3.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul3.v"/>
+        <Attr Name="ImportTime" Val="1751825960"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul4.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul4.v"/>
+        <Attr Name="ImportTime" Val="1751825965"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul5.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul5.v"/>
+        <Attr Name="ImportTime" Val="1751825969"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul6.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul6.v"/>
+        <Attr Name="ImportTime" Val="1751825977"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul7.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul7.v"/>
+        <Attr Name="ImportTime" Val="1751825983"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul8.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul8.v"/>
+        <Attr Name="ImportTime" Val="1751825987"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources/multipliers/mul9.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../sources/multipliers/mul9.v"/>
+        <Attr Name="ImportTime" Val="1751825991"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/conv_source.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../sources/coes/img1.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../sources/coes/img2.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../sources/coes/img3.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../sources/coes/w1.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../sources/coes/w2.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../sources/coes/w3.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="conv_source"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/constraints.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/new/constraints.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/conv_source.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="WEIGHT_2"/>
+  <BlockFileSet Type="BlockSrcs" Name="WEIGHT_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="IMAGE_3"/>
+  <BlockFileSet Type="BlockSrcs" Name="IMAGE_2"/>
+  <BlockFileSet Type="BlockSrcs" Name="WEIGHT_3"/>
+  <BlockFileSet Type="BlockSrcs" Name="IMAGE_1"/>
+</GenRun>

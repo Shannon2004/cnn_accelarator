@@ -1,0 +1,10 @@
+22:06:26 **** Build of configuration Debug for project DMA_transfer_system ****
+make all 
+Generating bif file for the system project
+Executing command '::scw::generate_bif -xpfm /home/vivado22/Thread_Exec_v1/nn_axis_v1/PS_PL_DMA_Transfer/design_1_wrapper/export/design_1_wrapper/design_1_wrapper.xpfm -domains standalone_psu_cortexa53_0 -bifpath /home/vivado22/Thread_Exec_v1/nn_axis_v1/PS_PL_DMA_Transfer/DMA_transfer_system/Debug/system.bif' on XSCT
+sdcard_gen --xpfm /home/vivado22/Thread_Exec_v1/nn_axis_v1/PS_PL_DMA_Transfer/design_1_wrapper/export/design_1_wrapper/design_1_wrapper.xpfm --sys_config design_1_wrapper --bif /home/vivado22/Thread_Exec_v1/nn_axis_v1/PS_PL_DMA_Transfer/DMA_transfer_system/Debug/system.bif --bitstream /home/vivado22/Thread_Exec_v1/nn_axis_v1/PS_PL_DMA_Transfer/DMA_transfer/_ide/bitstream/design_1_wrapper.bit --elf /home/vivado22/Thread_Exec_v1/nn_axis_v1/PS_PL_DMA_Transfer/DMA_transfer/Debug/DMA_transfer.elf,psu_cortexa53_0
+creating BOOT.BIN using /home/vivado22/Thread_Exec_v1/nn_axis_v1/PS_PL_DMA_Transfer/DMA_transfer/_ide/bitstream/design_1_wrapper.bit
+Running /home/vivado22/tools/Xilinx/Vitis/2022.1/bin/bootgen -arch zynqmp -image /home/vivado22/Thread_Exec_v1/nn_axis_v1/PS_PL_DMA_Transfer/DMA_transfer_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+
+22:06:32 Build Finished (took 5s.636ms)
+
